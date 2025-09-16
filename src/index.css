@@ -7,3 +7,9 @@
 body{
     font-family: "poppins";
 }
+.bg{
+    background: url("./assets/images/showcase/bg-img.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+
