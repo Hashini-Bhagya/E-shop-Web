@@ -1,5 +1,6 @@
 import React from 'react'
 import ProduuctGrid from '../Components/ProduuctGrid';
+import Footer from '../Components/Footer';
 
 const categories = [
     'All',
@@ -27,6 +28,8 @@ function Home2() {
       <ProduuctGrid />
 
     </div>
+
+    <Footer />
     </div>
   )
 }
